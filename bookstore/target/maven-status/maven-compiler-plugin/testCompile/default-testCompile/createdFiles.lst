@@ -1,0 +1,4 @@
+com\assignment\bookstore\service\BookServiceTest.class
+com\assignment\bookstore\repository\AuthorRepositoryTest.class
+com\assignment\bookstore\repository\BookRepositoryTest.class
+com\assignment\bookstore\service\AuthorServiceTest.class

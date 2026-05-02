@@ -1,0 +1,9 @@
+com\assignment\bookstore\controller\AuthorController.class
+com\assignment\bookstore\repository\AuthorRepository.class
+com\assignment\bookstore\service\AuthorService.class
+com\assignment\bookstore\controller\BookController.class
+com\assignment\bookstore\entity\Author.class
+com\assignment\bookstore\entity\Book.class
+com\assignment\bookstore\repository\BookRepository.class
+com\assignment\bookstore\BookstoreApplication.class
+com\assignment\bookstore\service\BookService.class
